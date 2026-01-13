@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Club 26 Street - El destino premium para entretenimiento nocturno. Eventos exclusivos, música en vivo y experiencias VIP.">
+    <meta name="keywords" content="club, nightlife, eventos, música, VIP, entretenimiento">
+    <title>Club 26 Street | Experiencia VIP Premium</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="loader"></div>
+            <p>CLUB 26ST</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">
+                    <span class="logo-text">CLUB</span>
+                    <span class="logo-number">26ST</span>
+                </a>
+            </div>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Nosotros</a></li>
+                <li><a href="#events" class="nav-link">Eventos</a></li>
+                <li><a href="#gallery" class="nav-link">Galería</a></li>
+                <li><a href="#vip" class="nav-link">VIP</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#booking" class="btn btn-primary">Reservar Clase</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-background">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="assets/hero-video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">EXPERIENCIA</span>
+                    <span class="title-line">ÚNICA</span>
+                </h1>
+                <p class="hero-subtitle">El destino más exclusivo de la ciudad</p>
+                <div class="hero-buttons">
+                    <a href="#events" class="btn btn-primary btn-large">Ver Eventos</a>
+                    <a href="#vip" class="btn btn-outline btn-large">Membresía VIP</a>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <a href="#about" class="scroll-indicator">
+                    <span>Descubre más</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Bienvenido</span>
+                <h2 class="section-title">Club 26 Street</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="assets/about-main.jpg" alt="Club 26 Street Interior">
+                    <div class="about-image-overlay">
+                        <div class="play-button" data-video="about">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <h3>Donde La Noche Cobra Vida</h3>
+                    <p>Desde nuestra apertura, Club 26 Street se ha convertido en el epicentro del entretenimiento nocturno premium. Fusionamos elegancia, música de clase mundial y experiencias inolvidables.</p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <h4>DJs Internacionales</h4>
+                            <p>Los mejores talentos del mundo</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-cocktail"></i>
+                            </div>
+                            <h4>Mixología Premium</h4>
+                            <p>Cócteles exclusivos y únicos</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <h4>Servicio VIP</h4>
+                            <p>Atención personalizada de lujo</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-sparkles"></i>
+                            </div>
+                            <h4>Ambiente Único</h4>
+                            <p>Diseño y tecnología de vanguardia</p>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary">Conoce Más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-subtitle">Próximamente</span>
+                <h2 class="section-title">Eventos Exclusivos</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="events-filter">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="party">Fiestas</button>
+                <button class="filter-btn" data-filter="concert">Conciertos</button>
+                <button class="filter-btn" data-filter="special">Especiales</button>
+            </div>
+
+            <div class="events-grid">
+                <article class="event-card" data-category="party">
+                    <div class="event-image">
+                        <img src="assets/event1.jpg" alt="Saturday Night Fever">
+                        <div class="event-date">
+                            <span class="date-day">20</span>
+                            <span class="date-month">ENE</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Fiesta</span>
+                        <h3 class="event-title">Saturday Night Fever</h3>
+                        <div class="event-meta">
+                            <span><i class="far fa-clock"></i> 22:00 - 05:00</span>
+                            <span><i class="fas fa-ticket-alt"></i> $50</span>
+                        </div>
+                        <p class="event-description">Una noche épica con los mejores hits y DJs locales.</p>
+                        <a href="#booking" class="btn btn-outline btn-small">Reservar</a>
+                    </div>
+                </article>
+
+                <article class="event-card" data-category="concert">
+                    <div class="event-image">
+                        <img src="assets/event2.jpg" alt="DJ Martin Solveig">
+                        <div class="event-date">
+                            <span class="date-day">27</span>
+                            <span class="date-month">ENE</span>
+                        </div>
+                        <div class="event-badge">Agotando</div>
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Concierto</span>
+                        <h3 class="event-title">DJ Martin Solveig en Vivo</h3>
+                        <div class="event-meta">
+                            <span><i class="far fa-clock"></i> 23:00 - 06:00</span>
+                            <span><i class="fas fa-ticket-alt"></i> $120</span>
+                        </div>
+                        <p class="event-description">El legendario DJ francés en una presentación exclusiva.</p>
+                        <a href="#booking" class="btn btn-outline btn-small">Reservar</a>
+                    </div>
+                </article>
+
+                <article class="event-card" data-category="special">
+                    <div class="event-image">
+                        <img src="assets/event3.jpg" alt="Valentine's Night">
+                        <div class="event-date">
+                            <span class="date-day">14</span>
+                            <span class="date-month">FEB</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Especial</span>
+                        <h3 class="event-title">Valentine's Night</h3>
+                        <div class="event-meta">
+                            <span><i class="far fa-clock"></i> 21:00 - 04:00</span>
+                            <span><i class="fas fa-ticket-alt"></i> $80 / Pareja</span>
+                        </div>
+                        <p class="event-description">Celebra el amor en una velada romántica y exclusiva.</p>
+                        <a href="#booking" class="btn btn-outline btn-small">Reservar</a>
+                    </div>
+                </article>
+
+                <article class="event-card" data-category="party">
+                    <div class="event-image">
+                        <img src="assets/event4.jpg" alt="Neon Nights">
+                        <div class="event-date">
+                            <span class="date-day">03</span>
+                            <span class="date-month">FEB</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Fiesta</span>
+                        <h3 class="event-title">Neon Nights</h3>
+                        <div class="event-meta">
+                            <span><i class="far fa-clock"></i> 22:00 - 05:00</span>
+                            <span><i class="fas fa-ticket-alt"></i> $60</span>
+                        </div>
+                        <p class="event-description">Fiesta temática con luces neón y música electrónica.</p>
+                        <a href="#booking" class="btn btn-outline btn-small">Reservar</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-cta">
+                <a href="#contact" class="btn btn-primary btn-large">Ver Calendario Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="section-header">
+            <span class="section-subtitle">Momentos</span>
+            <h2 class="section-title">Galería</h2>
+            <div class="title-divider"></div>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" data-aos="fade-up">
+                <img src="assets/gallery1.jpg" alt="Club 26 Street - Interior">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/gallery2.jpg" alt="Evento en vivo">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                <img src="assets/gallery3.jpg" alt="DJ Performance">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                <img src="assets/gallery4.jpg" alt="Área VIP">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                <img src="assets/gallery5.jpg" alt="Bar Premium">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item" data-aos="fade-up" data-aos-delay="500">
+                <img src="assets/gallery6.jpg" alt="Ambiente Nocturno">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-lightbox" id="lightbox">
+            <span class="lightbox-close">&times;</span>
+            <img src="" alt="" class="lightbox-image">
+            <div class="lightbox-nav">
+                <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIP Section -->
+    <section id="vip" class="vip">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-subtitle">Exclusividad</span>
+                <h2 class="section-title">Membresía VIP</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="vip-content">
+                <div class="vip-intro">
+                    <p>Únete a nuestro selecto grupo de miembros VIP y disfruta de privilegios exclusivos, acceso prioritario y experiencias personalizadas que elevarán tus noches al siguiente nivel.</p>
+                </div>
+
+                <div class="vip-tiers">
+                    <div class="vip-tier" data-aos="fade-up">
+                        <div class="tier-header">
+                            <i class="fas fa-star"></i>
+                            <h3>Silver</h3>
+                            <p class="tier-price">$199<span>/mes</span></p>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> Entrada prioritaria sin fila</li>
+                            <li><i class="fas fa-check"></i> 20% descuento en bebidas</li>
+                            <li><i class="fas fa-check"></i> Reserva de mesas estándar</li>
+                            <li><i class="fas fa-check"></i> Invitaciones a eventos especiales</li>
+                            <li><i class="fas fa-check"></i> Lista de invitados +2</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline">Suscribirse</a>
+                    </div>
+
+                    <div class="vip-tier featured" data-aos="fade-up" data-aos-delay="100">
+                        <div class="tier-badge">Más Popular</div>
+                        <div class="tier-header">
+                            <i class="fas fa-gem"></i>
+                            <h3>Gold</h3>
+                            <p class="tier-price">$499<span>/mes</span></p>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> Todo lo de Silver +</li>
+                            <li><i class="fas fa-check"></i> Acceso a área VIP</li>
+                            <li><i class="fas fa-check"></i> 35% descuento en bebidas</li>
+                            <li><i class="fas fa-check"></i> Bottle service con descuento</li>
+                            <li><i class="fas fa-check"></i> Host personal</li>
+                            <li><i class="fas fa-check"></i> Lista de invitados +5</li>
+                            <li><i class="fas fa-check"></i> Estacionamiento gratuito</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-primary">Suscribirse</a>
+                    </div>
+
+                    <div class="vip-tier" data-aos="fade-up" data-aos-delay="200">
+                        <div class="tier-header">
+                            <i class="fas fa-crown"></i>
+                            <h3>Platinum</h3>
+                            <p class="tier-price">$999<span>/mes</span></p>
+                        </div>
+                        <ul class="tier-features">
+                            <li><i class="fas fa-check"></i> Todo lo de Gold +</li>
+                            <li><i class="fas fa-check"></i> Acceso ilimitado VIP</li>
+                            <li><i class="fas fa-check"></i> Mesa privada reservada</li>
+                            <li><i class="fas fa-check"></i> 50% descuento en todo</li>
+                            <li><i class="fas fa-check"></i> Concierge 24/7</li>
+                            <li><i class="fas fa-check"></i> Meet & Greet con artistas</li>
+                            <li><i class="fas fa-check"></i> Lista de invitados ilimitada</li>
+                            <li><i class="fas fa-check"></i> Eventos privados exclusivos</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-outline">Suscribirse</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Reserva</span>
+                <h2 class="section-title">Agenda Tu Clase Ahora</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="booking-content">
+                <!-- Calendar Navigation -->
+                <div class="calendar-header">
+                    <button class="calendar-nav-btn" id="prevWeek">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <h3 class="calendar-month" id="currentMonth">Enero 2026</h3>
+                    <button class="calendar-nav-btn" id="nextWeek">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <!-- Week Days -->
+                <div class="week-days" id="weekDays">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+
+                <!-- Class Schedule -->
+                <div class="class-schedule" id="classSchedule">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+
+                <!-- Timezone selector -->
+                <div class="timezone-selector">
+                    <label for="timezone">
+                        <i class="fas fa-globe"></i>
+                        Zona Horaria:
+                    </label>
+                    <select id="timezone">
+                        <option value="GMT-6">Mérida GMT-6</option>
+                        <option value="GMT-5">Ciudad de México GMT-5</option>
+                        <option value="GMT-6" selected>Puebla GMT-6</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="booking-modal" id="bookingModal">
+        <div class="booking-modal-content">
+            <button class="booking-modal-close" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="booking-modal-header">
+                <h3>Confirma tu Reservación</h3>
+            </div>
+
+            <div class="booking-modal-body">
+                <div class="selected-class-info">
+                    <h4 id="modalClassName">Lagree Full Body</h4>
+                    <div class="class-details">
+                        <p>
+                            <i class="fas fa-calendar"></i>
+                            <span id="modalClassDate">Lunes, 13 Enero 2026</span>
+                        </p>
+                        <p>
+                            <i class="fas fa-clock"></i>
+                            <span id="modalClassTime">09:00 AM</span>
+                        </p>
+                        <p>
+                            <i class="fas fa-user"></i>
+                            <span id="modalInstructor">Sarah González</span>
+                        </p>
+                        <p>
+                            <i class="fas fa-hourglass-half"></i>
+                            <span id="modalDuration">50 minutos</span>
+                        </p>
+                        <p>
+                            <i class="fas fa-users"></i>
+                            <span id="modalSpots">8 espacios disponibles</span>
+                        </p>
+                    </div>
+                </div>
+
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group">
+                        <label for="bookingName">Nombre Completo *</label>
+                        <input type="text" id="bookingName" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookingEmail">Email *</label>
+                        <input type="email" id="bookingEmail" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookingPhone">Teléfono *</label>
+                        <input type="tel" id="bookingPhone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookingNotes">Notas (Opcional)</label>
+                        <textarea id="bookingNotes" name="notes" rows="3" placeholder="¿Primera clase? ¿Alguna lesión o condición que debamos conocer?"></textarea>
+                    </div>
+
+                    <div class="booking-terms">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="acceptTerms" required>
+                            <span>Acepto los <a href="#" target="_blank">términos y condiciones</a> y la <a href="#" target="_blank">política de cancelación</a></span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">
+                        Confirmar Reservación
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Visítanos</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Dirección</h4>
+                                <p>26 Street Avenue, Downtown District<br>Ciudad, País 00000</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+1 (555) 026-2626</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@club26st.com<br>reservas@club26st.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Horario</h4>
+                                <p>Jueves - Sábado: 20:00 - 05:00<br>Domingos especiales: Consultar calendario</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1!2d-73.99!3d40.74!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzI0LjAiTiA3M8KwNTknMjQuMCJX!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus"
+                        width="600"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Mantente Conectado</h2>
+                    <p>Suscríbete para recibir invitaciones exclusivas, ofertas especiales y noticias sobre nuestros eventos.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Tu email" required>
+                    <button type="submit" class="btn btn-primary">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-text">CLUB</span>
+                        <span class="logo-number">26ST</span>
+                    </div>
+                    <p>El destino premium para entretenimiento nocturno. Donde cada noche es una experiencia inolvidable.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#events">Eventos</a></li>
+                        <li><a href="#gallery">Galería</a></li>
+                        <li><a href="#vip">Membresía VIP</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Información</h3>
+                    <ul>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Código de Vestimenta</a></li>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contacto</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 26 Street Avenue</li>
+                        <li><i class="fas fa-phone-alt"></i> +1 (555) 026-2626</li>
+                        <li><i class="fas fa-envelope"></i> info@club26st.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Club 26 Street. Todos los derechos reservados. | Diseñado con pasión</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

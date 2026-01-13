@@ -1,0 +1,23 @@
+{
+  "name": "club26st-website",
+  "version": "1.0.0",
+  "description": "Modern, premium nightclub website for Club 26 Street",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=3000 --open=index.html",
+    "dev": "npx live-server --port=3000",
+    "build": "echo 'No build step required for static site'",
+    "deploy": "echo 'Configure deployment script for your hosting provider'"
+  },
+  "keywords": [
+    "nightclub",
+    "club",
+    "events",
+    "entertainment",
+    "website"
+  ],
+  "author": "Club 26 Street",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
